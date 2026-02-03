@@ -3,3 +3,9 @@ dist
 .env
 .DS_Store
 *.log
+
+# Compiled files in src (not needed because we have a dist folder)
+src/**/*.js
+src/**/*.js.map
+src/**/*.d.ts
+src/**/*.d.ts.map
